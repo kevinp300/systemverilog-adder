@@ -1,0 +1,9 @@
+# ModelSim / Questa generated stuff
+work/
+transcript
+vsim.wlf
+*.wlf
+*.log
+
+# VS Code config
+.vscode/
